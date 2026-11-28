@@ -14,14 +14,14 @@ export const skills: SkillCategory[] = [
   },
   {
     category: "Backend",
-    items: ["Spring Boot","Node.js", "Express", "REST APIs", "PHP"]
+    items: ["Spring Boot","Node.js", "Next.js", "Express", "REST APIs", "PHP"]
   },
   {
     category: "Database",
-    items: ["PostgreSQL", "MongoDB", "MySQL", "PostgreSQL"]
+    items: ["PostgreSQL", "MongoDB", "Supabase", "MySQL", "PostgreSQL"]
   },
   {
     category: "Tools",
-    items: ["Git", "AWS", "GitHub", "VS Code", "Vite"]
+    items: ["Claude", "Git", "AWS", "GitHub", "VS Code", "Vite"]
   },
 ];
